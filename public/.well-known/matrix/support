@@ -1,0 +1,8 @@
+{
+  "contacts": [
+    {
+      "role": "m.role.admin",
+      "matrix_id": "@winguse:wingu.se"
+    }
+  ]
+}
